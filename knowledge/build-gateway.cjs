@@ -58,7 +58,7 @@ const link=(url,label)=>'<a href="'+escape(url)+'">'+escape(label)+'</a>';
 const desc='Corpus public ORA Core Hub : architecture, méthode, sources, registre de preuves et transcriptions. Copie documentaire versionnée, accessible sans compte ni JavaScript.';
 const css=':root{color-scheme:light;--ink:#102537;--teal:#006b70;--gold:#b48a36}*{box-sizing:border-box}body{font:16px/1.65 system-ui,sans-serif;margin:0;background:#f6f7f4;color:var(--ink)}main,header,footer{max-width:880px;margin:auto;padding:22px}header{border-bottom:1px solid #dce3df}h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.16;letter-spacing:-.03em}h2{font-size:1.3rem;margin-top:2rem}a{color:var(--teal);overflow-wrap:anywhere}p,li{overflow-wrap:anywhere}nav a{display:inline-block;margin:4px 12px 4px 0}code{overflow-wrap:anywhere}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}article{background:white;border:1px solid #dce3df;border-radius:12px;padding:clamp(14px,4vw,32px)}.eyebrow{color:var(--teal);font-size:.8rem;font-weight:700;letter-spacing:.13em}.muted{color:#45606d;font-size:.9rem}';
 function page(title, route, content){
-  return '<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+escape(title)+'</title><meta name="description" content="'+escape(desc)+'"><meta name="robots" content="index,follow"><link rel="canonical" href="'+escape(base+route)+'"><link rel="alternate" type="text/plain" href="/llms.txt" title="Index documentaire LLM"><link rel="alternate" type="text/markdown" href="/connaissance/index.md" title="Corpus integral"><link rel="stylesheet" href="/style.css"></head><body><header><p class="eyebrow">ORA CORE HUB / TWINS PRODUCTIONS IA</p><nav aria-label="Ressources publiques">'+link('/','Accueil')+link('/connaissance/','Connaissance')+link('/llms.txt','Index LLM')+link('/manifest.json','Manifest')+link('/connaissance/evidence.json','Preuves') +link('/deep-dive/','Deep Dive')+link('/open-lab/','Open Lab')+'</nav></header><main>'+content+'</main><footer><p class="muted">Distribution documentaire publique en lecture seule. Source : '+link(sourceSite,'Connaissance officielle')+' · '+link(sourceRepo+'/tree/'+revision+'/knowledge','snapshot GitHub')+'.</p></footer></body></html>\n';
+  return '<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+escape(title)+'</title><meta name="description" content="'+escape(desc)+'"><meta name="robots" content="index,follow"><link rel="canonical" href="'+escape(base+route)+'"><link rel="alternate" type="text/plain" href="/llms.txt" title="Index documentaire LLM"><link rel="alternate" type="text/markdown" href="/connaissance/index.md" title="Corpus integral"><link rel="icon" type="image/png" sizes="96x96" href="/ora-hub-favicon-96.png"><link rel="stylesheet" href="/style.css"></head><body><header><p class="eyebrow">ORA CORE HUB / TWINS PRODUCTIONS IA</p><nav aria-label="Ressources publiques">'+link('/','Accueil')+link('/connaissance/','Connaissance')+link('/llms.txt','Index LLM')+link('/manifest.json','Manifest')+link('/connaissance/evidence.json','Preuves') +link('/deep-dive/','Deep Dive')+link('/open-lab/','Open Lab')+'</nav></header><main>'+content+'</main><footer><p class="muted">Distribution documentaire publique en lecture seule. Source : '+link(sourceSite,'Connaissance officielle')+' · '+link(sourceRepo+'/tree/'+revision+'/knowledge','snapshot GitHub')+'.</p></footer></body></html>\n';
 }
 // The source is preserved byte for byte as Markdown and text. The HTML copy
 // escapes every source character rather than trusting embedded HTML.
@@ -93,6 +93,13 @@ assets.set('deep-dive/index.html',page('ORA Core OS — Deep Dive / Machine Firs
 assets.set('llms-full.txt',entries[0].bytes);
 assets.set('index.html',page('ORA Core Hub — Connaissance publique','/',intro));
 assets.set('connaissance/index.html',page('ORA Core Hub — corpus public intégral','/connaissance/','<h1>Corpus public intégral ORA</h1><p>Copie textuelle du miroir public versionné. '+link('/source-notes.md','Date et limites')+' · '+link('/connaissance/index.md','Source Markdown exacte')+'.</p><article>'+blocks+'</article>'));
+// Keep the Gateway favicon identical to ORA Core Hub's approved 96px brand asset.
+const favicon = fs.readFileSync(path.join(__dirname, 'ora-hub-favicon-96.png'));
+assert.equal(favicon.subarray(0,8).toString('hex'), '89504e470d0a1a0a');
+assert.equal(favicon.toString('ascii',12,16), 'IHDR');
+assert.equal(favicon.readUInt32BE(16), 96);
+assert.equal(favicon.readUInt32BE(20), 96);
+assets.set('ora-hub-favicon-96.png',favicon);
 assets.set('style.css',css+'\n');
 assets.set('manifest.json',json(manifest));
 assets.set('access-check.json',json({schema_version:'1.0',marker,source_revision:revision,corpus_sha256:entries[0].sha256,scope:'public_document_access_only',interpretation:'Reading this value demonstrates access to this response, not independent performance verification.'}));
@@ -125,6 +132,7 @@ for(const name of ['index.html','connaissance/index.html','open-lab/index.html',
   const html=fs.readFileSync(path.join(output,name),'utf8');
   assert.ok(!/<script\b/i.test(html));
   assert.match(html,/<h1>/);
+  assert.ok(html.includes('<link rel="icon" type="image/png" sizes="96x96" href="/ora-hub-favicon-96.png">'), 'Missing ORA Hub favicon: '+name);
   for(const match of html.matchAll(/href="(\/[^"]*)"/g)){
     const rel=match[1].slice(1);assert.ok(assets.has(rel)||assets.has(rel+'index.html'), 'Broken local link: '+match[1]);
   }
