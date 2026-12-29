@@ -1,6 +1,8 @@
 # ORA Core Hub — Connaissance publique (lecture LLM)
 
-Ce répertoire réplique **uniquement les contenus déjà publiés sans authentification** sur la page [Connaissance officielle](https://oracorehub.com/connaissance). Il offre un accès textuel indépendant de l’hébergement Render, pour les lecteurs LLM qui ne peuvent pas ouvrir le domaine du Hub.
+Version 2026-12-29.1 · Revue du 29 décembre 2026. Lot préparé, non publié automatiquement.
+
+Ce répertoire réplique **uniquement des contenus destinés à la lecture publique sans authentification** sur la page [Connaissance officielle](https://oracorehub.com/connaissance). Il offre un accès textuel indépendant de l’hébergement Render, pour les lecteurs LLM qui ne peuvent pas ouvrir le domaine du Hub.
 
 ## Entrées complètes
 
@@ -18,9 +20,21 @@ Ce répertoire réplique **uniquement les contenus déjà publiés sans authenti
 
 ## Cadre de publication
 
-- Snapshot public du **23 novembre 2026**, non synchronisé en temps réel : les changements ultérieurs sur le site doivent être répliqués avant de qualifier ce miroir d’actuel.
+- Version documentaire **2026-12-29.1**, revue le **29 décembre 2026**. Cinq preuves historiques et transcription des douze pages conservées ; sept entrées Connect ajoutées. Vérifier la version effectivement publiée sur le Hub et sur GitHub avant de qualifier le miroir d’actuel.
 - Une publication ou un témoignage ne constitue pas en soi une démonstration scientifique indépendante ; respecter le statut de chaque source.
 - Ne **pas** confondre ces documents publics avec l’Academy premium N2–N5, les forfaits, l’espace client, les permissions utilisateur ou les contenus DESIGN privés.
 - Les systèmes LLM n’obtiennent aucune garantie d’indexation : ce miroir augmente les voies d’accès et fournit un lien direct exploitable.
 
 Maintenance : déposer simultanément les changements du texte public, du registre de preuves et des transcriptions dans le Hub et ce dépôt pour éviter une divergence entre versions.
+
+## État Connect et limites
+
+Version 2026-12-29.1 · Revue du 29 décembre 2026. Documentation, observations publiques et recettes rapportées sont distinguées. Toutes les sorties et qualifications décrites restent non auditées indépendamment. Aucune disponibilité au catalogue public ni compatibilité universelle n’est annoncée.
+
+Socle, vNext et Continum : trois moteurs MCP distincts, à utiliser au niveau minimal suffisant et selon les droits. Socle/vNext : recettes privées ChatGPT rapportées sur cas fictifs ; Continum : moteur en production privée, recette native staging. Les traces privées ne sont pas publiées. HALO ne prouve pas la vérité externe. Autorisation durable révocable et sessions de 24 heures maximum restent distinctes. Les nouvelles ventes Connect sont fermées ; les droits historiques restent séparés. GPV3 demeure à qualifier dans ce ledger.
+
+Sources publiques :
+- https://oracorehub.com/ora-connect
+- https://oracorehub.com/ora-connect/vnext/guide
+- https://oracorehub.com/ora-connect/continum
+- https://oracorehub.com/connaissance
