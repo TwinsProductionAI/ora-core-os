@@ -1,8 +1,6 @@
 # ORA Core Hub — page Connaissance : corpus public intégral
 
-> Copie textuelle des informations **déjà publiques** de la page Connaissance d’ORA Core Hub, y compris le texte des 12 diapositives de la présentation institutionnelle. Source officielle : https://oracorehub.com/connaissance · Export officiel : https://oracorehub.com/llms-full.txt · Copie de lecture indépendante (GitHub) au 23 novembre 2026. En cas de divergence, vérifier la version publiée sur le site et les sources primaires. La copie ne donne aucun accès aux fonctionnalités, formations premium ou données privées.
-
----
+Version 2026-12-29.1 · Revue du 29 décembre 2026. Copie documentaire préparée pour synchronisation ; sa présence locale ne prouve pas sa publication sur GitHub. Aucun accès aux données privées.
 
 # ORA — contenu public
 Source: https://oracorehub.com/connaissance
@@ -915,3 +913,94 @@ LinkedIn ↗
 Présenter clairement · Vérifier les faits · Protéger les données
 
 Revue du 20 novembre 2026. Publication des témoignages autorisée selon confirmation du responsable ORA. Les affirmations non vérifiées sont exclues. Aucun gain général n’est garanti.
+
+## ORA Connect : périmètres et preuves
+
+Version 2026-12-29.1 · Revue du 29 décembre 2026. Documentation, observations publiques et recettes rapportées sont distinguées. Toutes les sorties et qualifications décrites restent non auditées indépendamment. Aucune disponibilité au catalogue public ni compatibilité universelle n’est annoncée.
+
+### ORA-06 — Trois super-kernels MCP : responsabilités distinctes
+
+Classe : documented · Date de revue : 2026-12-29
+
+Socle structure les sessions, missions, références déclarées et incertitudes. vNext organise les révisions d’un dossier, les éléments fournis et la décision humaine sur une révision précise. Continum ajoute la continuité de workflows et la revue de leurs étapes. « Super-kernels MCP » désigne ici ces trois moteurs de gouvernance ; ce ne sont ni de nouveaux LLM ni la preuve d’exécution de tout le noyau canonique.
+
+Limites : Routage recommandé au niveau minimal suffisant : Socle pour cadrer, vNext pour réviser et décider, Continum pour la continuité multi-étapes. Ce principe ne démontre pas un routeur autonome universel. Le contrôle structurel ne vérifie pas la vérité externe ; la décision finale reste humaine.
+
+Sources publiques :
+- https://oracorehub.com/ora-connect
+- https://oracorehub.com/ora-connect/vnext/guide
+- https://oracorehub.com/ora-connect/continum
+
+### ORA-07 — LLM, agents, formats et capacités
+
+Classe : documented · Date de revue : 2026-12-29
+
+Un LLM produit ou interprète du contenu ; un agent coordonne des étapes et des outils dans les permissions de son environnement. MCP relie une application compatible aux outils ORA. GrenaPrompt structure une demande ; GPV2 en organise le transport et les contraintes. La mention GPV3 désigne une évolution à qualifier : ce ledger ne certifie ni son déploiement ni son équivalence avec GPV2.
+
+Limites : Modules et skills décrivent des capacités ou procédures selon les droits, versions et outils réellement disponibles ; une liste documentaire ne prouve pas leur exécution. Connect seul ne donne pas accès aux formations Academy ni aux générateurs de l’écosystème. La compatibilité avec tout LLM ou agent n’est pas établie.
+
+Sources publiques :
+- https://oracorehub.com/ora-connect
+- https://oracorehub.com/ora-connect/vnext/guide
+- https://oracorehub.com/connaissance
+
+### ORA-08 — Socle : recette privée ChatGPT sur cas fictifs
+
+Classe : reported_test · Date de revue : 2026-12-29
+
+Au bilan du 29 décembre 2026, ORA rapporte une qualification privée Socle dans ChatGPT sur des cas fictifs, avec traces de session et contrôles d’accès. Il s’agit d’une recette bornée, distincte d’une disponibilité au catalogue public.
+
+Limites : Date indiquée : revue du bilan, pas nouveau test. Les traces opérationnelles privées ne sont pas publiées ici ; le lecteur public peut consulter la documentation, mais ne peut pas reproduire ce verdict à partir de ces seules pages. Aucun audit indépendant ni généralisation aux dossiers réels.
+
+Sources publiques :
+- https://oracorehub.com/ora-connect
+- https://oracorehub.com/connaissance
+
+### ORA-09 — vNext : recette privée ChatGPT sur cas fictifs
+
+Classe : reported_test · Date de revue : 2026-12-29
+
+Au bilan du 29 décembre 2026, ORA rapporte une qualification privée vNext dans ChatGPT sur des cas fictifs, avec autorisation OAuth, ouverture de session et révocation tracées. Les contrôles de révision et la décision humaine sont séparés de la génération du LLM.
+
+Limites : Date indiquée : revue du bilan, pas nouveau test. Les traces privées ne sont pas exposées. La documentation publique ne constitue pas un journal brut de recette. Aucune recette universelle, présence au catalogue ou validation indépendante n’est déduite de ce statut.
+
+Sources publiques :
+- https://oracorehub.com/ora-connect/vnext/guide
+- https://oracorehub.com/connaissance
+
+### ORA-10 — Continum : production privée et recette native staging
+
+Classe : reported_test · Date de revue : 2026-12-29
+
+Au bilan du 29 décembre 2026, le moteur Continum est en production privée selon les droits existants. La recette native ChatGPT rapportée concerne le staging sur données fictives ; elle ne constitue pas une recette native de production.
+
+Limites : La page publique décrit le point d’entrée, pas les dossiers privés. Les traces de qualification restent privées. Aucune publication au catalogue, compatibilité universelle, exécution intégrale de skills privés ou certification de vérité externe n’est revendiquée.
+
+Sources publiques :
+- https://oracorehub.com/ora-connect/continum
+- https://oracorehub.com/ora-connect/vnext/guide
+- https://oracorehub.com/connaissance
+
+### ORA-11 — HALO, autorisation durable et session de travail
+
+Classe : documented · Date de revue : 2026-12-29
+
+L’autorisation durable d’un moteur est explicite, révocable et soumise aux droits actuels. Elle est distincte de la session de travail, limitée à 24 heures au maximum ou moins selon le droit. HALO permet de retrouver un état et de demander une reprise dans une nouvelle session ; export ou import Markdown restent facultatifs.
+
+Limites : La reprise ne prolonge ni le droit ni un ancien consentement, et ne transmet pas automatiquement une approbation à une nouvelle révision. Un reçu HALO contient des repères et empreintes : il dépend des données serveur, n’est pas une sauvegarde autonome ni une preuve de vérité. Espaces personnels et professionnels restent séparés.
+
+Sources publiques :
+- https://oracorehub.com/ora-connect/vnext/guide
+- https://oracorehub.com/ora-connect/continum
+
+### ORA-12 — Offres Connect visibles, nouvelles ventes fermées
+
+Classe : observed_public · Date de revue : 2026-12-29
+
+Au 29 décembre 2026, les forfaits Connect Essentiel, Professionnel et Organisation sont visibles. Le checkout des nouveaux forfaits Connect reste fermé. Les accès historiques demeurent soumis à leurs droits et échéances existants ; cette mise à jour documentaire ne les modifie pas.
+
+Limites : Connect seul se distingue de l’écosystème avec formations et générateurs. La qualification PayPal reste séparée et incomplète ; aucun paiement réel ou succès de trois recettes Sandbox n’est revendiqué. Le contrôle interne de conservation des droits n’est pas un audit indépendant public.
+
+Sources publiques :
+- https://oracorehub.com/connaissance
+- https://oracorehub.com/forfaits?family=connect
